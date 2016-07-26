@@ -7,4 +7,8 @@ As a GotIt! user I want to
 - list items
 - add a picture to an item
 - delete an item
+- test NFC working properly
+- work with UHF RFIDS
+- work with passive RFIDs
+
 
